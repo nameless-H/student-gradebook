@@ -1,0 +1,13 @@
+Python cache files
+pycache/ *.pyc
+
+Mac System files
+.DS_Store
+
+Virtual environments
+venv/ env/
+
+Streamlit secrets
+.streamlit/secrets.toml
+
+Data
